@@ -1,8 +1,9 @@
-print("===USE INFORMATION")
+#datatype and input
+print("USER INFORMATION")
 
 name = input("Enter Your Name")
 age = int(input("Enter Your Age"))
-print("\nName:", name)
+print("Name:", name)
 print("Age:",age)
 
 print("\n===CALCULATOR===")
